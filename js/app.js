@@ -98,11 +98,11 @@ function initNavigation() {
   }
 
 
-  // Brand logo click returns to overview
+  // Brand logo click returns to active default view (Neo Gen Technologies)
   const brandLogo = document.getElementById("brand-logo-trigger");
   if (brandLogo) {
     brandLogo.addEventListener("click", () => {
-      switchTab("view-overview");
+      switchTab("view-neogen");
     });
   }
 }

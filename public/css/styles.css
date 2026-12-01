@@ -2118,3 +2118,379 @@ input[type="range"] {
     gap: 1rem;
   }
 }
+
+/* ==========================================================================
+   VENTURE VISIBILITY TOGGLE (Hides multi-venture items without removing them)
+   ========================================================================== */
+.venture-hidden {
+  display: none !important;
+}
+
+/* ==========================================================================
+   NEO GEN TECHNOLOGIES LOGO HEADER & INVESTOR CHRONOLOGY
+   ========================================================================== */
+.neogen-brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.neogen-header-logo {
+  height: 44px;
+  width: 44px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 212, 255, 0.28);
+  box-shadow: 0 4px 12px rgba(2, 9, 30, 0.22);
+  background: #02091E;
+}
+
+.neogen-investor-hero {
+  background: linear-gradient(135deg, #02091E 0%, #07193B 55%, #0B2A66 100%);
+  color: #FFFFFF;
+  padding: 2.5rem 2.25rem;
+  border-radius: var(--radius-xl);
+  margin-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(0, 212, 255, 0.22);
+  box-shadow: 0 18px 40px -10px rgba(2, 9, 30, 0.45);
+}
+
+.neogen-investor-hero::after {
+  content: '';
+  position: absolute;
+  top: -40%;
+  right: -12%;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, rgba(0, 212, 255, 0.16) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.neogen-hero-grid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2rem;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.neogen-hero-logo-box {
+  width: 150px;
+  height: 150px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 212, 255, 0.35);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  background: #02091E;
+  flex-shrink: 0;
+}
+
+.neogen-hero-logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.neogen-investor-hero .hero-tag {
+  background: rgba(0, 212, 255, 0.14);
+  color: #7DD3FC;
+  border: 1px solid rgba(0, 212, 255, 0.35);
+}
+
+.neogen-investor-hero .hero-title {
+  color: #FFFFFF;
+  margin-bottom: 0.65rem;
+}
+
+.neogen-investor-hero .hero-desc {
+  color: rgba(226, 232, 240, 0.88);
+  margin-bottom: 1.35rem;
+}
+
+.neogen-seed-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.15rem;
+  margin-bottom: 2rem;
+}
+
+.seed-kpi-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-top: 4px solid #0052FF;
+  border-radius: var(--radius-md);
+  padding: 1.35rem 1.25rem;
+  box-shadow: var(--shadow-card);
+  transition: var(--transition);
+}
+
+.seed-kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.seed-kpi-card.accent-emerald {
+  border-top-color: #10B981;
+}
+
+.seed-kpi-card.accent-cyan {
+  border-top-color: #0284C7;
+}
+
+.seed-kpi-card.accent-navy {
+  border-top-color: #0A2540;
+}
+
+.seed-kpi-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 0.4rem;
+}
+
+.seed-kpi-val {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: var(--text-main);
+  line-height: 1.15;
+  margin-bottom: 0.35rem;
+}
+
+.seed-kpi-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Chronology Steps */
+.chronology-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.chronology-step {
+  background: #F8FAFC;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.4rem;
+  position: relative;
+}
+
+.chronology-step-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.3rem 0.7rem;
+  border-radius: 20px;
+  background: #DBEAFE;
+  color: #1D4ED8;
+  margin-bottom: 0.85rem;
+}
+
+.chronology-step-badge.badge-repay {
+  background: #D1FAE5;
+  color: #047857;
+}
+
+.chronology-step-badge.badge-bonus {
+  background: #0A2540;
+  color: #7DD3FC;
+}
+
+.chronology-step h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.45rem;
+  color: var(--text-main);
+}
+
+.chronology-step-amount {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: #0052FF;
+  margin-bottom: 0.5rem;
+}
+
+.chronology-step p {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+/* 24-Month Quarterly Bonus Grid */
+.bonus-quarters-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 900px) {
+  .bonus-quarters-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .bonus-quarters-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Marketing Channels Reference Grid (Meta Ads & Google Ads) */
+.marketing-channels-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.marketing-channel-card {
+  background: #F8FAFC;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1.15rem;
+  transition: var(--transition);
+}
+
+.marketing-channel-card:hover {
+  border-color: #93C5FD;
+  background: #FFFFFF;
+  box-shadow: var(--shadow-card);
+}
+
+.marketing-logo-wrap {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+}
+
+.marketing-channel-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 0.35rem;
+}
+
+.marketing-channel-desc {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+@media (max-width: 768px) {
+  .marketing-channels-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.bonus-quarter-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1rem;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.bonus-quarter-card:hover {
+  border-color: #2563EB;
+  box-shadow: 0 8px 20px -6px rgba(37, 99, 235, 0.16);
+}
+
+.bonus-quarter-card.q-highlight {
+  background: linear-gradient(180deg, #EFF6FF 0%, #FFFFFF 100%);
+  border-color: #93C5FD;
+}
+
+.bonus-quarter-card.q-cap {
+  background: linear-gradient(180deg, #02091E 0%, #0A2540 100%);
+  border-color: rgba(0, 212, 255, 0.4);
+  color: #FFFFFF;
+}
+
+.bonus-quarter-card.q-cap .q-label {
+  color: #7DD3FC;
+}
+
+.bonus-quarter-card.q-cap .q-amount {
+  color: #FFFFFF;
+}
+
+.bonus-quarter-card.q-cap .q-note {
+  color: rgba(226, 232, 240, 0.8);
+}
+
+.q-label {
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #2563EB;
+  margin-bottom: 0.35rem;
+}
+
+.q-amount {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 0.25rem;
+}
+
+.q-note {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.investor-portal-note {
+  margin-top: 1.35rem;
+  padding: 1rem 1.25rem;
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 0.88rem;
+  color: #1E3A8A;
+}
+
+@media (max-width: 900px) {
+  .neogen-hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .neogen-hero-logo-box {
+    margin: 0 auto;
+    width: 120px;
+    height: 120px;
+  }
+
+  .chronology-timeline {
+    grid-template-columns: 1fr;
+  }
+}

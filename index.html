@@ -3,17 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Executive Multi-Venture Portal | FM AI, NeoGen & BloomPress</title>
-  <meta name="description" content="Verified financial models, factual revenue streams, CPA validation schematics, and multi-venture profit accumulation for FitMind AI, NeoGen Technologies, and BloomPress Publishers.">
+  <title>Neo Gen Technologies | Executive Investor Portal</title>
+  <meta name="description" content="Neo Gen Technologies Seed Capital Chronology, 90-Day Principal Repayment, 24-Month Investor Quarterly Bonus Schedule, and Executive Portal financial projections.">
   <link rel="stylesheet" href="css/styles.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>">
+  <link rel="icon" href="images/neogen-logo.jpg">
 </head>
 <body>
 
   <!-- Top Sticky Navigation -->
   <header class="top-nav">
     <div class="nav-container">
-      <div class="brand-badge" id="brand-logo-trigger">
+      <!-- Neo Gen Technologies Brand Header -->
+      <div class="brand-badge neogen-brand-lockup" id="brand-logo-trigger">
+        <img src="images/neogen-logo.jpg" alt="Neo Gen Technologies Logo" class="neogen-header-logo">
+        <div class="brand-info">
+          <span class="brand-title">Neo Gen Technologies</span>
+          <span class="brand-sub">Executive Investor Portal</span>
+        </div>
+      </div>
+
+      <!-- Hidden Multi-Venture Brand Badge (Preserved for future re-enable) -->
+      <div class="brand-badge venture-hidden" id="brand-logo-trigger-legacy">
         <div class="brand-logo-icon">BV</div>
         <div class="brand-info">
           <span class="brand-title">Venture Advisory</span>
@@ -21,28 +31,31 @@
         </div>
       </div>
 
-      <!-- Desktop Navigation Tabs -->
+      <!-- Desktop Navigation Tabs (Other ventures hidden, preserved for future) -->
       <nav class="nav-tabs desktop-tabs" aria-label="Main Navigation">
-        <button class="tab-btn active" data-target="view-overview">
+        <button class="tab-btn venture-hidden" data-target="view-overview">
           <span>Overview</span>
         </button>
-        <button class="tab-btn" data-target="view-fmai">
+        <button class="tab-btn venture-hidden" data-target="view-fmai">
           <span>FM AI Gym</span>
         </button>
-        <button class="tab-btn" data-target="view-neogen">
-          <span>NeoGen Tech</span>
+        <button class="tab-btn active" data-target="view-neogen">
+          <span>Neo Gen Technologies</span>
         </button>
-        <button class="tab-btn gold-tab" data-target="view-bloom">
+        <button class="tab-btn gold-tab venture-hidden" data-target="view-bloom">
           <span>BloomPress</span>
         </button>
-        <a href="/investment-allocation.html" class="tab-btn" style="text-decoration:none;">
+        <a href="/investment-allocation.html" class="tab-btn venture-hidden" style="text-decoration:none;">
           <span>Investment Required</span>
         </a>
       </nav>
 
       <!-- Nav Actions & Mobile Toggle -->
       <div class="nav-actions">
-        <button class="btn-mobile-toggle" id="btn-mobile-menu" aria-label="Toggle mobile menu" aria-expanded="false">
+        <a href="#neogen-executive-details" class="btn-cpa-audit" style="text-decoration:none; background: #0A2540;">
+          <span>Executive Portal ↓</span>
+        </a>
+        <button class="btn-mobile-toggle venture-hidden" id="btn-mobile-menu" aria-label="Toggle mobile menu" aria-expanded="false">
           <span class="hamburger-bar"></span>
           <span class="hamburger-bar"></span>
           <span class="hamburger-bar"></span>
@@ -50,51 +63,51 @@
       </div>
     </div>
 
-    <!-- Mobile Horizontal Quick Tab Bar (Always accessible on phones) -->
-    <div class="mobile-subnav-bar">
+    <!-- Mobile Horizontal Quick Tab Bar (Hidden while single-venture mode is active) -->
+    <div class="mobile-subnav-bar venture-hidden">
       <div class="mobile-tabs-scroll">
-        <button class="tab-btn active" data-target="view-overview">Overview</button>
+        <button class="tab-btn" data-target="view-overview">Overview</button>
         <button class="tab-btn" data-target="view-fmai">FM AI</button>
-        <button class="tab-btn" data-target="view-neogen">NeoGen</button>
+        <button class="tab-btn active" data-target="view-neogen">NeoGen</button>
         <button class="tab-btn gold-tab" data-target="view-bloom">BloomPress</button>
         <a href="/investment-allocation.html" class="tab-btn" style="text-decoration:none;">Investment Required</a>
       </div>
     </div>
 
-    <!-- Full Mobile Dropdown / Drawer -->
-    <div class="mobile-drawer" id="mobile-drawer">
+    <!-- Full Mobile Dropdown / Drawer (Preserved, hidden in single-venture mode) -->
+    <div class="mobile-drawer venture-hidden" id="mobile-drawer">
       <div class="mobile-drawer-inner">
         <div class="drawer-section-title">PORTFOLIO VENTURES</div>
         <div class="mobile-drawer-links">
-          <button class="drawer-nav-item active" data-target="view-overview">
+          <button class="drawer-nav-item venture-hidden" data-target="view-overview">
             <div class="drawer-icon" style="background:#EFF6FF; color:#0052FF;">📊</div>
             <div class="drawer-text">
               <strong>Portfolio Overview</strong>
               <small>Consolidated P&L, Simulator & Multi-Venture Model</small>
             </div>
           </button>
-          <button class="drawer-nav-item" data-target="view-fmai">
+          <button class="drawer-nav-item venture-hidden" data-target="view-fmai">
             <div class="drawer-icon" style="background:#EFF6FF; color:#0052FF;">📱</div>
             <div class="drawer-text">
               <strong>FitMind AI (Gym App)</strong>
               <small>12 Revenue Streams, AdMob, LTV & Watch Schematics</small>
             </div>
           </button>
-          <button class="drawer-nav-item" data-target="view-neogen">
+          <button class="drawer-nav-item active" data-target="view-neogen">
             <div class="drawer-icon" style="background:#EFF6FF; color:#2563EB;">⚡</div>
             <div class="drawer-text">
               <strong>NeoGen Technologies</strong>
               <small>AI Automation, GHL Architecture & Paid Ad Campaigns</small>
             </div>
           </button>
-          <button class="drawer-nav-item" data-target="view-bloom">
+          <button class="drawer-nav-item venture-hidden" data-target="view-bloom">
             <div class="drawer-icon" style="background:#FAF5EB; color:#9A7432;">📚</div>
             <div class="drawer-text">
               <strong>BloomPress Publishers</strong>
               <small>5 Verified Packages, 100% Royalties & Profit Margins</small>
             </div>
           </button>
-          <a href="/investment-allocation.html" class="drawer-nav-item" style="text-decoration:none;">
+          <a href="/investment-allocation.html" class="drawer-nav-item venture-hidden" style="text-decoration:none;">
             <div class="drawer-icon" style="background:#EFF6FF; color:#0052FF;">💼</div>
             <div class="drawer-text">
               <strong>Investment Required</strong>
@@ -106,8 +119,34 @@
     </div>
   </header>
 
-  <!-- Live Financial Highlights Ticker -->
+  <!-- Neo Gen Technologies Highlights Ticker -->
   <div class="financial-ticker-bar">
+    <div class="ticker-inner">
+      <div class="ticker-metric">
+        <span class="ticker-label">SEED MONEY:</span>
+        <span class="ticker-value">$12,500 IMMEDIATE</span>
+      </div>
+      <div class="ticker-metric">
+        <span class="ticker-label">PRINCIPAL PAYBACK:</span>
+        <span class="ticker-value" style="color: #34D399;">100% IN 90 DAYS</span>
+      </div>
+      <div class="ticker-metric">
+        <span class="ticker-label">BONUS HORIZON:</span>
+        <span class="ticker-value">24 MONTHS (Q1 – Q8)</span>
+      </div>
+      <div class="ticker-metric">
+        <span class="ticker-label">QUARTERLY BONUS:</span>
+        <span class="ticker-value">$30K → $90K</span>
+      </div>
+      <div class="ticker-metric">
+        <span class="ticker-label">AGENCY NET MARGIN:</span>
+        <span class="ticker-badge">68% – 75%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legacy Portfolio Ticker (Hidden, preserved for future) -->
+  <div class="financial-ticker-bar venture-hidden">
     <div class="ticker-inner">
       <div class="ticker-metric">
         <span class="ticker-label">PORTFOLIO RUN-RATE:</span>
@@ -136,9 +175,9 @@
   <main class="main-content">
 
     <!-- ====================================================================
-         VIEW 1: PORTFOLIO OVERVIEW & CONSOLIDATED SIMULATOR
+         VIEW 1: PORTFOLIO OVERVIEW & CONSOLIDATED SIMULATOR (HIDDEN)
          ==================================================================== -->
-    <section id="view-overview" class="view-section active">
+    <section id="view-overview" class="view-section venture-hidden">
       <div class="hero-banner">
         <span class="hero-tag">Consolidated Investment Thesis</span>
         <h1 class="hero-title">Three High-Yield <span class="highlight-blue">Growth Engines</span> Under Unified Governance</h1>
@@ -493,9 +532,9 @@
 
 
     <!-- ====================================================================
-         VIEW 2: FITMIND AI (FM AI) DEEP DIVE (WHITE + BLUE)
+         VIEW 2: FITMIND AI (FM AI) DEEP DIVE (HIDDEN)
          ==================================================================== -->
-    <section id="view-fmai" class="view-section">
+    <section id="view-fmai" class="view-section venture-hidden">
       <div class="hero-banner" style="border-top: 5px solid #0052FF;">
         <span class="hero-tag">Venture Deep Dive • Proposal Verified</span>
         <h1 class="hero-title">FitMind AI: <span class="highlight-blue">All 12 Revenue Streams</span> & Wearable Schematics</h1>
@@ -926,22 +965,203 @@
 
 
     <!-- ====================================================================
-         VIEW 3: NEOGEN TECHNOLOGIES (WHITE + BLUE)
+         VIEW 3: NEOGEN TECHNOLOGIES (ACTIVE INVESTOR & EXECUTIVE PORTAL)
          ==================================================================== -->
-    <section id="view-neogen" class="view-section">
-      <div class="hero-banner neogen-hero">
-        <span class="hero-tag" style="background: #EFF6FF; color: #2563EB;">Agency & Automation Infrastructure</span>
-        <h1 class="hero-title">NeoGen Technologies: <span style="color: #2563EB;">AI Automation & Paid Growth Systems</span></h1>
-        <p class="hero-desc">
-          Executive leadership by <strong>Donovan Barker (Co-Founder & CEO)</strong> and <strong>Arsalan Abbas (Founder & CTO)</strong>. Delivering high-ticket Go High Level architecture, AI voice/chat agents, n8n automation, and paid ad acquisition systems with predictable ROI.
-        </p>
-        <div class="btn-group">
-          <a href="https://neogentechnologies.com" target="_blank" class="btn-cpa-audit" style="background: #2563EB;">Visit Live Site: neogentechnologies.com ↗</a>
+    <section id="view-neogen" class="view-section active">
+      <!-- Neo Gen Technologies Logo Hero Header -->
+      <div class="neogen-investor-hero">
+        <div class="neogen-hero-grid">
+          <div class="neogen-hero-logo-box">
+            <img src="images/neogen-logo.jpg" alt="Neo Gen Technologies Logo">
+          </div>
+          <div>
+            <span class="hero-tag">Seed Money &bull; 90-Day Principal Payback &bull; 24-Month Quarterly Bonus</span>
+            <h1 class="hero-title">Neo Gen Technologies</h1>
+            <p class="hero-desc">
+              Short-term seed capital opportunity with <strong>100% principal repaid in 90 days</strong> plus escalating <strong>quarterly investor bonuses for 24 months (Q1 through Q8)</strong>. Executive leadership by <strong>Donovan Barker (Co-Founder &amp; CEO)</strong> and <strong>Arsalan Abbas (Founder &amp; CTO)</strong>.
+            </p>
+            <div class="btn-group">
+              <a href="#neogen-investor-chronology" class="btn-cpa-audit" style="background: #0052FF; text-decoration:none;">View Investor Chronology &amp; Bonus Schedule ↓</a>
+              <a href="#neogen-executive-details" class="btn-cpa-audit" style="background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.28); text-decoration:none;">Executive Portal Details ↓</a>
+              <a href="https://neogentechnologies.com" target="_blank" rel="noopener noreferrer" class="btn-cpa-audit" style="background: transparent; border: 1px solid rgba(0, 212, 255, 0.45); color: #7DD3FC; text-decoration:none;">neogentechnologies.com ↗</a>
+            </div>
+          </div>
         </div>
       </div>
 
-      <!-- Paid Campaign Economics Funnel -->
+      <!-- Seed Money Key Terms Summary -->
+      <div class="neogen-seed-summary-grid">
+        <div class="seed-kpi-card">
+          <div class="seed-kpi-label">Seed Money Required</div>
+          <div class="seed-kpi-val mono">$12,500</div>
+          <div class="seed-kpi-sub">Immediate deployment upon commitment</div>
+        </div>
+        <div class="seed-kpi-card accent-emerald">
+          <div class="seed-kpi-label">Principal Repayment</div>
+          <div class="seed-kpi-val mono" style="color: #10B981;">90 Days</div>
+          <div class="seed-kpi-sub">Full $12,500 investment paid back to investors</div>
+        </div>
+        <div class="seed-kpi-card accent-cyan">
+          <div class="seed-kpi-label">Quarterly Bonus Term</div>
+          <div class="seed-kpi-val mono" style="color: #0284C7;">24 Months</div>
+          <div class="seed-kpi-sub">8 consecutive quarterly investor bonuses (Q1–Q8)</div>
+        </div>
+        <div class="seed-kpi-card accent-navy">
+          <div class="seed-kpi-label">Quarterly Bonus Range</div>
+          <div class="seed-kpi-val mono" style="color: #0A2540;">$30K → $90K</div>
+          <div class="seed-kpi-sub">Q1 $30K, Q2 $36K, Q3 $42K scaling through Q8 @ $90K</div>
+        </div>
+      </div>
+
+      <!-- Investor Chronology & 24-Month Quarterly Bonus Schedule -->
+      <div class="section-block" id="neogen-investor-chronology">
+        <div class="section-head">
+          <div>
+            <span class="section-tag" style="background: #EFF6FF; color: #2563EB;">Investor Layout Chronology</span>
+            <h2 class="section-title">Seed Capital Chronology &amp; 24-Month Investor Bonus Schedule</h2>
+            <p class="section-sub">Simple short-term seed loan structure engineered for rapid principal recovery in 90 days and strong quarterly upside over 24 months.</p>
+          </div>
+          <span class="tab-pill pill-blue" style="background: #0A2540; color: #7DD3FC;">$12.5K Seed → 90-Day Payback</span>
+        </div>
+
+        <!-- 3-Step Chronology -->
+        <div class="chronology-timeline">
+          <div class="chronology-step">
+            <span class="chronology-step-badge">Phase 1 • Immediate</span>
+            <h3>Seed Money Deployment</h3>
+            <div class="chronology-step-amount mono">$12,500</div>
+            <p>Immediate seed capital injection to fuel Neo Gen Technologies' high-margin AI automation client acquisition and delivery pipeline.</p>
+          </div>
+
+          <div class="chronology-step">
+            <span class="chronology-step-badge badge-repay">Phase 2 • Day 90</span>
+            <h3>Full Principal Paid Back</h3>
+            <div class="chronology-step-amount mono" style="color: #10B981;">$12,500</div>
+            <p>100% of the $12,500 investor principal is paid back in 90 days—de-risking the short-term loan early in the cycle.</p>
+          </div>
+
+          <div class="chronology-step">
+            <span class="chronology-step-badge badge-bonus">Phase 3 • Months 1–24</span>
+            <h3>Quarterly Investor Bonuses</h3>
+            <div class="chronology-step-amount mono" style="color: #0A2540;">Q1 – Q8</div>
+            <p>Escalating investor quarterly bonus paid each quarter for the next 24 months, starting at $30,000 in Q1 and scaling through Q8 @ $90,000.</p>
+          </div>
+        </div>
+
+        <!-- Quarterly Bonus Breakdown Grid -->
+        <h3 style="font-size: 1.05rem; margin-bottom: 0.35rem; color: var(--text-main);">24-Month Investor Quarterly Bonus Schedule (Q1 – Q8)</h3>
+        <p style="font-size: 0.86rem; color: var(--text-muted);">Quarterly bonus distributions across 8 quarters following seed deployment:</p>
+
+        <div class="bonus-quarters-grid">
+          <div class="bonus-quarter-card q-highlight">
+            <div class="q-label">Quarter 1 (Q1)</div>
+            <div class="q-amount mono">$30,000</div>
+            <div class="q-note">Month 3 Distribution</div>
+          </div>
+          <div class="bonus-quarter-card q-highlight">
+            <div class="q-label">Quarter 2 (Q2)</div>
+            <div class="q-amount mono">$36,000</div>
+            <div class="q-note">Month 6 Distribution</div>
+          </div>
+          <div class="bonus-quarter-card q-highlight">
+            <div class="q-label">Quarter 3 (Q3)</div>
+            <div class="q-amount mono">$42,000</div>
+            <div class="q-note">Month 9 Distribution</div>
+          </div>
+          <div class="bonus-quarter-card q-highlight">
+            <div class="q-label">Quarter 4 (Q4)</div>
+            <div class="q-amount mono">$50,000</div>
+            <div class="q-note">Month 12 Distribution</div>
+          </div>
+          <div class="bonus-quarter-card q-highlight">
+            <div class="q-label">Quarter 5 (Q5)</div>
+            <div class="q-amount mono">$60,000</div>
+            <div class="q-note">Month 15 Distribution</div>
+          </div>
+          <div class="bonus-quarter-card q-highlight">
+            <div class="q-label">Quarter 6 (Q6)</div>
+            <div class="q-amount mono">$70,000</div>
+            <div class="q-note">Month 18 Distribution</div>
+          </div>
+          <div class="bonus-quarter-card q-highlight">
+            <div class="q-label">Quarter 7 (Q7)</div>
+            <div class="q-amount mono">$80,000</div>
+            <div class="q-note">Month 21 Distribution</div>
+          </div>
+          <div class="bonus-quarter-card q-cap">
+            <div class="q-label">Quarter 8 (Q8)</div>
+            <div class="q-amount mono">$90,000</div>
+            <div class="q-note">Month 24 Target Bonus</div>
+          </div>
+        </div>
+
+        <div class="investor-portal-note">
+          <div>
+            <strong>Questions on marketing channels or core service offerings?</strong><br>
+            <span>Supporting details are available directly below in the Neo Gen Technologies Executive Portal.</span>
+          </div>
+          <a href="#neogen-executive-details" class="btn-cpa-audit" style="background: #2563EB; text-decoration:none; white-space:nowrap;">Jump to Executive Portal ↓</a>
+        </div>
+      </div>
+
+      <!-- Executive Portal Reference Anchor -->
+      <div id="neogen-executive-details" style="scroll-margin-top: 90px;"></div>
+
+      <!-- Marketing Channels Reference (Meta Ads + Google Ads — No Paid Campaign Numbers) -->
       <div class="section-block">
+        <div class="section-head">
+          <div>
+            <span class="section-tag" style="background: #EFF6FF; color: #2563EB;">Marketing Infrastructure</span>
+            <h2 class="section-title">Client Acquisition &amp; Marketing Channels</h2>
+            <p class="section-sub">Neo Gen Technologies leverages dual-channel paid media platforms to drive qualified B2B inquiries and enterprise pipeline.</p>
+          </div>
+          <span class="tab-pill pill-blue" style="background: #EFF6FF; color: #2563EB;">Meta Ads + Google Ads</span>
+        </div>
+
+        <div class="marketing-channels-grid">
+          <!-- Meta Ads Official Logo Card -->
+          <div class="marketing-channel-card">
+            <div class="marketing-logo-wrap" aria-label="Meta Ads Official Logo">
+              <svg width="34" height="24" viewBox="0 0 287 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="metaGrad1" x1="25" y1="150" x2="260" y2="40" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#0064E0"/>
+                    <stop offset="50%" stop-color="#0082FB"/>
+                    <stop offset="100%" stop-color="#00A3FF"/>
+                  </linearGradient>
+                </defs>
+                <path d="M214.2 0C181.6 0 156.9 21.8 143.5 41.3C130.1 21.8 105.4 0 72.8 0C30.4 0 0 36.6 0 85.4C0 144.6 38.6 192 78.6 192C109.7 192 128.4 170.3 143.5 144.2C158.6 170.3 177.3 192 208.4 192C248.4 192 287 144.6 287 85.4C287 36.6 256.6 0 214.2 0ZM78.6 158.5C57.1 158.5 32.5 127.6 32.5 85.4C32.5 54.4 49.4 33.5 72.8 33.5C98.4 33.5 117.1 55.6 128.8 75.8L125.1 82.3C108.9 110.9 96.3 158.5 78.6 158.5ZM208.4 158.5C190.7 158.5 178.1 110.9 161.9 82.3L158.2 75.8C169.9 55.6 188.6 33.5 214.2 33.5C237.6 33.5 254.5 54.4 254.5 85.4C254.5 127.6 229.9 158.5 208.4 158.5Z" fill="url(#metaGrad1)"/>
+              </svg>
+            </div>
+            <div>
+              <div class="marketing-channel-title">Meta Ads (Facebook &amp; Instagram)</div>
+              <p class="marketing-channel-desc">
+                Targeted B2B demand generation and automated lead-capture funnels reaching agency founders, medical practices, and local service operators across Facebook and Instagram placements.
+              </p>
+            </div>
+          </div>
+
+          <!-- Google Ads Official Logo Card -->
+          <div class="marketing-channel-card">
+            <div class="marketing-logo-wrap" aria-label="Google Ads Official Logo">
+              <svg width="32" height="30" viewBox="0 0 192 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12.7 128.4L69.4 30.2C76.7 17.5 92.9 13.2 105.6 20.5C118.3 27.8 122.6 44 115.3 56.7L58.6 154.9C51.3 167.6 35.1 171.9 22.4 164.6C9.7 157.3 5.4 141.1 12.7 128.4Z" fill="#FBBC04"/>
+                <path d="M179.3 128.4L122.6 30.2C115.3 17.5 99.1 13.2 86.4 20.5C73.7 27.8 69.4 44 76.7 56.7L133.4 154.9C140.7 167.6 156.9 171.9 169.6 164.6C182.3 157.3 186.6 141.1 179.3 128.4Z" fill="#4285F4"/>
+                <circle cx="35.5" cy="141.6" r="26.5" fill="#34A853"/>
+              </svg>
+            </div>
+            <div>
+              <div class="marketing-channel-title">Google Ads (Search &amp; Performance)</div>
+              <p class="marketing-channel-desc">
+                High-intent search capture targeting businesses actively seeking Go High Level CRM architecture, AI voice/chat automation, and full-stack digital growth systems.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paid Campaign Economics Funnel (HIDDEN FOR NOW) -->
+      <div class="section-block venture-hidden">
         <div class="section-head">
           <div>
             <span class="section-tag" style="background: #EFF6FF; color: #2563EB;">Paid Acquisition Funnel</span>
@@ -972,8 +1192,8 @@
         </div>
       </div>
 
-      <!-- NeoGen Profit Accumulation Table -->
-      <div class="section-block">
+      <!-- NeoGen Profit Accumulation Table (Agency Cash Flow - HIDDEN FOR NOW) -->
+      <div class="section-block venture-hidden">
         <div class="section-head">
           <div>
             <span class="section-tag" style="background: #EFF6FF; color: #2563EB;">Agency Cash Flow</span>
@@ -1006,9 +1226,9 @@
 
 
     <!-- ====================================================================
-         VIEW 4: BLOOMPRESS PUBLISHERS (SUBTLE GOLD + WHITE)
+         VIEW 4: BLOOMPRESS PUBLISHERS (HIDDEN)
          ==================================================================== -->
-    <section id="view-bloom" class="view-section">
+    <section id="view-bloom" class="view-section venture-hidden">
       <div class="hero-banner bloom-hero">
         <span class="hero-tag bloom-tag">Literary House Atelier • Fifth Avenue & Mayfair</span>
         <h1 class="bloom-title">BloomPress Publishers: <span style="color: #9A7432;">100% Author Royalties</span> & Archival Craftsmanship</h1>
